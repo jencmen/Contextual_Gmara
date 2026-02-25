@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>קורא גמרא מודע־חכמים</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="reader-shell">
+      <header>
+        <h1>קורא גמרא מודע־חכמים</h1>
+        <p>
+          העבירו עכבר על שמות חכמים מודגשים כדי לפתוח חלון הקשר עם פרטים
+          ביוגרפיים והיסטוריים.
+        </p>
+      </header>
+
+      <article id="gemara-text" class="gemara-text" aria-label="קטע גמרא"></article>
+
+      <aside id="sage-tooltip" class="sage-tooltip hidden" role="tooltip" aria-live="polite">
+        <h2 id="tooltip-name"></h2>
+        <p id="tooltip-era"></p>
+        <p id="tooltip-details"></p>
+      </aside>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
